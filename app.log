@@ -1,0 +1,64 @@
+2025-07-21 18:24:47,859 - INFO - Program started
+2025-07-21 18:35:22,005 - INFO - Program started
+2025-07-21 18:35:29,534 - INFO - Division successful
+2025-07-21 18:35:29,534 - INFO - Division operation completed
+2025-07-21 18:35:34,888 - INFO - Program started
+2025-07-21 18:35:36,319 - ERROR - Attempted division by zero
+2025-07-21 18:35:36,320 - INFO - Division operation completed
+2025-07-21 18:35:42,497 - INFO - Program started
+2025-07-21 18:35:46,529 - ERROR - Invalid input: not a number
+2025-07-21 18:35:46,529 - INFO - Division operation completed
+2025-07-21 18:42:48,337 - INFO - Program started
+2025-07-21 18:42:55,197 - INFO - Division successful
+2025-07-21 18:42:55,197 - INFO - Division operation completed
+2025-07-21 18:42:55,197 - ERROR - File not found
+2025-07-21 19:29:27,494 - INFO - Program started
+2025-07-21 19:29:29,375 - INFO - Division successful
+2025-07-21 19:29:29,375 - INFO - Division operation completed
+2025-07-21 19:29:29,376 - ERROR - File not found
+2025-07-21 19:29:33,444 - INFO - Validation successful
+2025-07-21 19:34:47,616 - INFO - Program started
+2025-07-21 19:34:51,003 - INFO - Division successful
+2025-07-21 19:34:51,003 - INFO - Division operation completed
+2025-07-21 19:34:51,003 - ERROR - File not found
+2025-07-21 19:34:53,626 - INFO - Validation successful
+2025-07-21 19:34:53,626 - INFO - This is an INFO message
+2025-07-21 19:34:53,627 - WARNING - This is a WARNING message
+2025-07-21 19:34:53,627 - ERROR - This is an ERROR message
+2025-07-21 19:34:53,627 - CRITICAL - This is a CRITICAL message
+2025-08-03 19:28:46,956 - INFO - Program started
+2025-08-03 19:28:50,409 - INFO - Division successful
+2025-08-03 19:28:50,409 - INFO - Division operation completed
+2025-08-03 19:28:50,409 - ERROR - File not found
+2025-08-03 19:28:52,880 - ERROR - Invalid input: not a number
+2025-08-03 19:28:52,881 - INFO - This is an INFO message
+2025-08-03 19:28:52,881 - WARNING - This is a WARNING message
+2025-08-03 19:28:52,881 - ERROR - This is an ERROR message
+2025-08-03 19:28:52,881 - CRITICAL - This is a CRITICAL message
+2025-08-03 19:28:56,053 - INFO - Program started
+2025-08-03 19:28:57,501 - INFO - Division successful
+2025-08-03 19:28:57,501 - INFO - Division operation completed
+2025-08-03 19:28:57,502 - ERROR - File not found
+2025-08-03 19:28:59,780 - INFO - Validation successful
+2025-08-03 19:28:59,780 - INFO - This is an INFO message
+2025-08-03 19:28:59,780 - WARNING - This is a WARNING message
+2025-08-03 19:28:59,780 - ERROR - This is an ERROR message
+2025-08-03 19:28:59,780 - CRITICAL - This is a CRITICAL message
+2025-08-03 19:29:04,068 - INFO - Program started
+2025-08-03 19:29:08,432 - INFO - Division successful
+2025-08-03 19:29:08,433 - INFO - Division operation completed
+2025-08-03 19:29:08,433 - ERROR - File not found
+2025-08-03 19:29:17,821 - WARNING - Validation Failed: Value must be positive
+2025-08-03 19:29:17,821 - INFO - This is an INFO message
+2025-08-03 19:29:17,821 - WARNING - This is a WARNING message
+2025-08-03 19:29:17,821 - ERROR - This is an ERROR message
+2025-08-03 19:29:17,822 - CRITICAL - This is a CRITICAL message
+2025-08-03 19:29:21,025 - INFO - Program started
+2025-08-03 19:29:21,945 - ERROR - Attempted division by zero
+2025-08-03 19:29:21,945 - INFO - Division operation completed
+2025-08-03 19:29:21,946 - ERROR - File not found
+2025-08-03 19:29:28,702 - INFO - Validation successful
+2025-08-03 19:29:28,702 - INFO - This is an INFO message
+2025-08-03 19:29:28,702 - WARNING - This is a WARNING message
+2025-08-03 19:29:28,702 - ERROR - This is an ERROR message
+2025-08-03 19:29:28,702 - CRITICAL - This is a CRITICAL message
